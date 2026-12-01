@@ -423,20 +423,32 @@ img { max-width: 100%; }
 
 .toc-meta { color: var(--text-6); }
 
+/* One flowing line of names, so an odd number of projects never leaves one
+   alone in a column. Each name carries its separator in front of it; the list
+   is pulled left by one separator and clipped, so a line never starts with a
+   dot and never ends with one. */
 .toc-projects {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2px 12px;
   padding: 2px 0 10px 28px;
   border-bottom: 1px solid var(--border);
+}
+.toc-projects-clip { overflow: hidden; }
+.toc-projects-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -20px;
 }
 .toc-projects a {
   color: var(--text-4);
   font-size: 13px;
-  padding: 5px 0;
+  padding: 4px 0;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+}
+.toc-projects a::before {
+  content: '·';
+  display: inline-block;
+  width: 20px;
+  text-align: center;
+  color: var(--text-6);
 }
 .toc-projects a:hover { color: var(--text); }
 
@@ -715,15 +727,21 @@ img { max-width: 100%; }
 
 .index-item {
   display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px;
   border-radius: 14px;
   background: rgba(15, 15, 14, 0.08);
   color: var(--bg);
   min-width: 0;
 }
 .index-item:hover { background: rgba(15, 15, 14, 0.16); color: var(--bg); }
+/* Seven projects: the first (the featured one) is a wide tile across two cells
+   on phones and tablets, so every row comes out full; on wide screens all
+   seven share one row. The rest are upright tiles, so a long name like
+   "MadinahGuider" has the tile's whole width. */
+.index-item:first-child { grid-column: span 2; flex-direction: row; align-items: center; gap: 12px; }
 
 .index-logo,
 .project-logo {
@@ -741,12 +759,11 @@ img { max-width: 100%; }
 .project-logo { width: 64px; height: 64px; border-radius: 15px; }
 
 .index-text { display: flex; flex-direction: column; min-width: 0; }
+/* Names wrap at a space rather than end in "…". */
 .index-name {
   font-size: 14px;
   font-weight: 600;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  line-height: 1.25;
 }
 .index-kind { font-size: 12px; opacity: 0.7; }
 
@@ -1019,14 +1036,15 @@ img { max-width: 100%; }
 }
 
 @media (min-width: 720px) {
-  .project-index { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .project-index { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .mockup { padding: 28px; }
   .mockup img { max-height: 420px; }
   .carousel-stage { height: 420px; }
 }
 
 @media (min-width: 1100px) {
-  .project-index { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .project-index { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .index-item:first-child { grid-column: auto; flex-direction: column; align-items: flex-start; gap: 10px; }
   .split-a { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
   .split-b { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
   .carousel-stage { height: 440px; }

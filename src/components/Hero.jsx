@@ -37,9 +37,13 @@ export default function Hero() {
             <span className="toc-meta">{PROJECTS.length}</span>
           </a>
           <div className="toc-projects">
-            {PROJECTS.map(p => (
-              <a key={p.id} href={'#' + p.id}>{p.name}</a>
-            ))}
+            <div className="toc-projects-clip">
+              <div className="toc-projects-list">
+                {PROJECTS.map(p => (
+                  <a key={p.id} href={'#' + p.id}>{p.name}</a>
+                ))}
+              </div>
+            </div>
           </div>
           <a href="#contact" className="toc-link">
             <span className="toc-label"><span className="toc-num">04</span>Contact</span>

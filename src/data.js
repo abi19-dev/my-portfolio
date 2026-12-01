@@ -43,7 +43,7 @@ export const PROJECTS = [
   { id: 'madinahguider', name: 'MadinahGuider', kind: 'Mobile app', tagline: 'Your digital companion through Madinah.',
     summary: 'A tourism app for visitors to Madinah: GPS navigation, guided tours, offline maps and an audio guide, with a web admin and a .NET API behind it. App Store and Google Play release in preparation.',
     role: 'Full Stack Developer', period: '2025 – Present', tags: ['React Native', '.NET', 'PostgreSQL', 'Stripe', 'Azure'],
-    mockup: 'Madinah2026Showcase.webp', mockupMobile: 'Madinah2026ShowcaseMobile.webp', logo: R2 + 'MadinahGuiderLogoPortfolio.png', logoBg: 'transparent', logoPad: '0px', logoPadSm: '0px', logoFit: 'contain', logoScale: 1,
+    mockup: 'Madinah2026Hero.webp', mockupMobile: 'Madinah2026HeroMobile.webp', logo: R2 + 'MadinahGuiderLogoPortfolio.png', logoBg: 'transparent', logoPad: '0px', logoPadSm: '0px', logoFit: 'contain', logoScale: 1,
     learn: [
       'Built a complete tourism app with React Native, a web admin and a .NET API, with GPS navigation, guided tours and a place recommender.',
       'Rebuilt the app and the admin around a new design in 2026 and added offline map packs drawn from OpenStreetMap, an audio guide, personal routes and Premium through Stripe Checkout.',
@@ -51,7 +51,7 @@ export const PROJECTS = [
     slides: shots('MadinahGuider', ['Madinah2026Home.webp', 'Madinah2026Recommended.webp', 'Madinah2026Location.webp', 'Madinah2026LocationText.webp', 'Madinah2026Map.webp', 'Madinah2026MapPlace.webp', 'Madinah2026Routes.webp', 'Madinah2026Route.webp', 'Madinah2026Tour.webp', 'Madinah2026Navigation.webp', 'Madinah2026OwnRoute.webp', 'Madinah2026Profile.webp', 'Madinah2026Premium.webp', 'Madinah2026Report.webp']) },
   { id: 'karatebhapp', name: 'KarateBH App', kind: 'Mobile app', tagline: 'With sports values, we strengthen society — together.',
     summary: 'A mobile app for organization and communication within the Karate Federation of Bosnia and Herzegovina.',
-    role: 'App Developer', period: 'Karate Federation of BiH', tags: ['React Native', 'Figma', 'Illustrator'],
+    role: 'App Developer', period: '2024', tags: ['React Native', 'Figma', 'Illustrator'],
     mockup: 'karateBHAppGradientPopravni.png', mockupMobile: 'GradientTest.png', logo: R2 + 'karatebhappicon.png', logoBg: 'transparent', logoPad: '0px', logoPadSm: '0px', logoFit: 'contain', logoScale: 1,
     learn: [
       'Developed a mobile application for the Karate Federation of Bosnia and Herzegovina.',
@@ -61,7 +61,7 @@ export const PROJECTS = [
     slides: shots('KarateBH App', ['KarateAppMockup.png', 'KarateAppMockup2.png', 'KarateAppMockup3.png']) },
   { id: 'karatebhwebsite', name: 'KarateBH Website', kind: 'Website', tagline: 'With sports values, we strengthen society — together.',
     summary: "The federation's public website — news, clubs, documents and an admin panel for publishing — designed in Figma and built in React, for desktop and mobile.",
-    role: 'Web Developer & Designer', period: 'Karate Federation of BiH', tags: ['React', 'Figma', 'UI/UX', 'Claude Code'],
+    role: 'Web Developer & Designer', period: '2024 – Present', tags: ['React', 'Figma', 'UI/UX', 'Claude Code'],
     link: 'https://karatebih.ba', linkLabel: 'karatebih.ba',
     mockup: 'KarateWebsite2026.webp', mockupMobile: 'KarateWebsite2026.webp', logo: R2 + 'karatebhappicon.png', logoBg: 'transparent', logoPad: '0px', logoPadSm: '0px', logoFit: 'contain', logoScale: 1,
     learn: [
@@ -72,7 +72,7 @@ export const PROJECTS = [
     slides: shots('KarateBH Website', ['KarateWebHome.webp', 'KarateWebPopular.webp', 'KarateWebLatest.webp', 'KarateWebAllNews.webp', 'KarateWebClubs.webp', 'KarateWebDocuments.webp', 'KarateWebAbout.webp', 'KarateMobileHome.webp', 'KarateMobileLatest.webp', 'KarateMobileNews.webp', 'KarateMobileClubs.webp', 'KarateMobileAbout.webp', 'KarateMobileDocuments.webp', 'KarateWebLogin.webp', 'KarateWebAdmin.webp', 'KarateWebAdminNews.webp', 'KarateWebAdminDocuments.webp', 'KarateWebAdminSponsors.webp']) },
   { id: 'lezzet', name: 'Lezzet', kind: 'E-commerce', tagline: 'Irresistible chocolate delight.',
     summary: 'An online shop for a family business making chocolate pralines, mendiants and truffles — catalogue, orders and accounts.',
-    role: 'Web Developer & Designer', period: 'Family business', tags: ['C# / .NET', 'SQL', 'Azure Blob'],
+    role: 'Web Developer & Designer', period: 'Mar 2024 – Jan 2025', tags: ['C# / .NET', 'SQL', 'Azure Blob'],
     mockup: 'LezzetLanding.png', mockupMobile: 'LezzetLandingMobile.png', logo: R2 + 'LezzetLogo.png', logoBg: 'transparent', logoPad: '0px', logoPadSm: '0px', logoFit: 'contain', logoScale: 1,
     learn: [
       'Designed and developed an e-commerce website for a family business specializing in chocolate pralines, mendiants and truffles.',
