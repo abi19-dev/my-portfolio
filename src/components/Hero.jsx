@@ -52,7 +52,7 @@ export default function Hero() {
         <span className="mono-label">Now</span>
         <div className="now-body">
           <span className="now-title">Open to new full-stack roles</span>
-          <span className="now-text">Previously Software Engineer at RUBICON, Dec 2025 – Sep 2026.</span>
+          <span className="now-text">Running Selektor, my fantasy football app on the App Store and Google Play. Previously Software Engineer at RUBICON, Dec 2025 – Sep 2026.</span>
         </div>
       </div>
 

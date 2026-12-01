@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# images prepared for upload to the R2 bucket (not served from the repo)
+r2-upload/
